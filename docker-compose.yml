@@ -1,0 +1,14 @@
+volumes:
+  online-store-psql:
+
+services:
+  database:
+    container_name: "orders-db"
+    image: "postgres:19"
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    env_file:
+      - .env
+    volumes:
+      - online-store-psql:/var/lib/postgresql
