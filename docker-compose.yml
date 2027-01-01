@@ -3,6 +3,7 @@ volumes:
 
 services:
   database:
+    container_name: "online-store-db"
     image: "postgres:19"
     restart: unless-stopped
     ports:
